@@ -36,14 +36,14 @@
     "tslib": "^1.9.0",
     "xlsx": "^0.17.0",
     "zone.js": "~0.8.26",
-    "serialize-javascript": ">=3.1.0"
+    "serialize-javascript": ">=7.1.5"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^15.0.0",
+    "@angular-devkit/build-angular": "^21.2.33",
     "@angular/cli": "~15.0.2",
     "@angular/compiler-cli": "~15.0.3",
     "@angular/language-service": "~7.2.0",
-    "@nrwl/angular": "^15.2.4",
+    "@nrwl/angular": "^19.8.4",
     "@types/jasmine": "~2.8.8",
     "@types/jasminewd2": "~2.0.3",
     "@types/node": "~8.9.4",
@@ -57,7 +57,7 @@
     "karma-jasmine": "~1.1.2",
     "karma-jasmine-html-reporter": "^0.2.2",
     "protractor": "~7.0.0",
-    "serialize-javascript": ">=3.1.0",
+    "serialize-javascript": ">=7.1.5",
     "ts-node": "~7.0.0",
     "tslint": "~5.11.0",
     "typescript": "~3.2.2"
